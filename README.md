@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Cory 👋
 
 <!--
 **vocory253/vocory253** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+🌱 I am currently a junior at the University of Washington, studying Computer Science
+🔭 I have previously completed a SWE Internship @ Nokia and am continuing with Nokia through a SWE Co-Op
+
+📫 Feel free to reach me here: 
+  -> cvo253@uw.edu
