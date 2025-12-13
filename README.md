@@ -1,6 +1,4 @@
-# Hi, I'm Cory 👋
-
-## 💫 About Me:
+# 💫 About Me:
 Hey! I'm currently a junior at the University of Washington - Seattle studying Computer Science. <br><br>I am an incoming SWE Intern @ ServiceNow and have previously interned @ Nokia. <br><br>Feel free to reach me at:<br><br>->  cvo253@uw.edu
 
 
